@@ -1,4 +1,4 @@
-1.เข้าสู่หน้า Local ที่ได้ Setting ไว้แล้วไปยังเมนู "New Item"
+1.เข้าสู่หน้า Local ที่ได้ Setting ไว้แล้วไปยังเมนู "Manage Jenkins"
 
 ![](https://github.com/Tulakan123/Assignment-1/blob/main/image_jenkins/1.PNG?raw=true)
 
@@ -10,7 +10,7 @@
 
 ![](https://github.com/Tulakan123/Assignment-1/blob/main/image_jenkins/3.PNG?raw=true)
 
-4.จากนั้นให้ย้อนกลับไปที่หน้าหลักเพื่อเลือกเมนู "Manage Jenkins"
+4.จากนั้นให้ย้อนกลับไปที่หน้าหลักเพื่อเลือกเมนู "Manage Item"
 
 ![](https://github.com/Tulakan123/Assignment-1/blob/main/image_jenkins/4.PNG?raw=true)
 
